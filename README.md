@@ -62,9 +62,12 @@ The thread running through all of it is **reliability and safety engineering**: 
 
 <br>
 
-### **Software Engineer | AI, ML & Data Science**
+### **Software Engineer**
 **Wenzhou Hams Information Technology Company Limited** · Full-time · Hybrid · Wenzhou, Zhejiang, China · *Oct 2021 – Jun 2024*
 
+- Designed and built **AI agents and LLM-powered features** that automated business tasks, connected to backend services, databases and third-party systems
+- Designed, trained and evaluated **machine learning models** for business use cases — data preparation, feature engineering and model evaluation through to serving predictions behind REST APIs
+- Applied **data science** methods — exploratory and statistical analysis and model evaluation — to turn business data into decisions
 - Built **backend services and REST APIs** using **Python** and **Node.js/Express** against PostgreSQL and MongoDB, serving internal business operations and client-facing applications
 - Designed **ETL workflows and integration services** covering ingestion, transformation, validation, persistence and reporting across multiple data sources
 - Designed **relational schemas and indexing strategies**, normalised existing models, and optimised slow query paths across reporting workloads
@@ -75,7 +78,7 @@ The thread running through all of it is **reliability and safety engineering**: 
 - Supported **deployments and live production systems**, debugging incidents and shipping fixes against running services
 - Collaborated in **agile, cross-functional teams** — code review, version control workflows, and iterative delivery alongside frontend and product colleagues
 
-> `Python` · `SQL` · `Node.js` · `Express` · `PostgreSQL` · `MongoDB` · `Docker`
+> `Python` · `scikit-learn` · `LLM APIs` · `SQL` · `Node.js` · `PostgreSQL` · `MongoDB` · `Docker`
 
 ***
 
