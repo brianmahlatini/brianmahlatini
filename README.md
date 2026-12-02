@@ -20,7 +20,7 @@
 
 I build **production systems that actually run** — generative AI systems, ML models and AI agents — not demos, not notebooks. Systems that handle real traffic, fail safely, and leave an audit trail.
 
-> **A note on the projects:** these repositories are portfolio versions of the kind of systems I build for companies. Client data is confidential and can't be shared publicly, so each project is rebuilt on non-confidential data that mirrors real business scenarios — and every repo's README states exactly what data it uses.
+> **A note on the projects: these repositories are portfolio versions of the kind of systems I build for companies. Client data is confidential and can't be shared publicly, so each project is rebuilt on non-confidential data that mirrors real business scenarios — and every repo's README states exactly what data it uses.**
 
 My work spans three connected areas:
 
@@ -90,30 +90,42 @@ The thread running through all of it is **reliability and safety engineering**: 
 
 Multi-agent consensus pipeline with **signature verification**, parallel enrichment, a **weighted agent panel**, a **disagreement index** that forces human review when agents diverge, and a **self-healing dead-letter replay** path.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔹 [Idempotent Financial Reconciliation Engine](https://github.com/brianmahlatini/Idempotent-Financial-Reconciliation-Engine)
 **`n8n`** **`Reconciliation`** **`Idempotency`** — **44 nodes**
 
 Scheduled **three-way reconciliation** across payment providers and a card gateway. Deterministic **GL cross-reference with 0.01 tolerance**, exposure-banded routing, and **suspense-account parking** for unmatched exposure.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔹 [Real-Time E-Commerce Order Intelligence Pipeline](https://github.com/brianmahlatini/Real-Time-E-Commerce-Order-Intelligence-Pipeline)
 **`n8n`** **`Fraud Scoring`** **`LLM Cost Gate`** — **43 nodes**
 
 **Dual-mode intake** (webhook + batch sweep), parallel risk/inventory/shipping enrichment, a **deterministic fraud prescorer that gates LLM spend**, and confidence-gated fulfilment routing.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔹 [AI-Powered HR Candidate Screening Pipeline](https://github.com/brianmahlatini/AI-Powered-HR-Candidate-Screening-Pipeline)
 **`n8n`** **`Bias Shield`** **`Structured LLM Output`** — **40 nodes**
 
 A **bias shield** scrubs PII and detects protected-attribute language ***before*** inference; the scorer only ever sees a scrubbed CV, and **any bias flag forces unconditional human review**.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔹 [Multi-Channel Customer Support Triage & Auto-Resolution](https://github.com/brianmahlatini/Multi-Channel-Customer-Support-Triage-Auto-Resolution-Engine)
 **`n8n`** **`Intent Classification`** **`SLA Engine`** — **47 nodes**
 
 Webhook + email intake, language detection, sentiment scoring, **KB-powered auto-resolution**, and **SLA clocks scaled by tier and urgency** — with complaints and non-English traffic **always** escalating to a human.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔹 [Claims Confidence-Gated Document Extraction](https://github.com/brianmahlatini/Claims-Confidence-Gated-Document-Extraction)
 **`n8n`** **`OCR`** **`Confidence Floors`**
 
 Document extraction with **per-field confidence floors** — anything below threshold routes to human verification rather than silently entering the system.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔹 [IBU Claims Self-Healing Ingest Pipeline](https://github.com/brianmahlatini/IBU-Claims-Self-Healing-Ingest-Pipeline)
 **`n8n`** **`Self-Healing`** **`Retry & Backoff`**
@@ -123,40 +135,56 @@ Claims ingest with **automatic fault recovery** — failed records are quarantin
 > ***Design principles shared across all seven:***
 > *idempotency-first · parallel enrichment · rules before models with a measurable LLM cost gate · confidence floors · explicit autonomy boundaries · append-only audit rows · quarantine fallbacks · per-run metrics*
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔹 [Incident Triage with Gemini](https://github.com/brianmahlatini/incident-triage-gemini)
 **`Python`** **`FastAPI`** **`React`** **`TypeScript`** **`Gemini (Vertex AI)`**
 
 Turns an unstructured operational incident report into a **validated, structured triage record** — category, summary, priority, recommended next action and an **explicit decision on whether a human must review it**. Gemini is measured against a keyword baseline, and a **deterministic offline provider** lets the whole system run with no credentials.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔹 [Multi-Agent Financial Intelligence Platform](https://github.com/brianmahlatini/Multi-Agent-Financial-Intelligence-Platform)
 **`Python`** **`FastAPI`** **`Agent Workflow`** **`Pandas`** **`PostgreSQL`** **`React`** **`TypeScript`** **`Plotly`**
 
 An AI analyst workspace where specialised agents handle research, data normalisation, ratio analysis, risk review and report writing. **Financial ratios and trends are calculated in Python, not guessed by the LLM**; reports carry **source citations**, multi-year historical comparisons, a JSONL audit log, and a **human approve/reject step** before anything is finalised.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔹 [AI Cybersecurity Threat Detection & Response Agent](https://github.com/brianmahlatini/AI-Cybersecurity-Threat-Detection-and-Response-Agent)
 **`Python`** **`FastAPI`** **`scikit-learn`** **`Isolation Forest`** **`React`** **`PostgreSQL`** **`Docker`**
 
 Security-operations platform that scores events with **explainable rules plus an Isolation Forest anomaly score**, correlates them into incidents by user and source IP, enriches them against a threat-intelligence IOC feed, and prepares response recommendations (deterministic by default, optional OpenAI assessment). **Containment is simulated and always requires human approval.** Built on synthetic security events with tests.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔹 [Multimodal AI Customer Support Agent](https://github.com/brianmahlatini/Multimodal-AI-Customer-Support-Agent)
 **`Python`** **`FastAPI`** **`Multimodal LLM`** **`Speech-to-Text`** **`PostgreSQL`** **`Redis`** **`React`** **`Docker`**
 
 Support automation across text, voice recordings, screenshots and uploaded documents: transcription, **intent and sentiment detection**, account lookup, resolution recommendations and ticket creation, with a **human-handover policy**, conversation memory and an audit trail, plus a React case-triage console. Provider abstraction runs in mock mode or with OpenAI.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔹 [AI ModelOps & LLM Observability Platform](https://github.com/brianmahlatini/AI-ModelOps-and-LLM-Observability-Platform)
 **`Python`** **`FastAPI`** **`React`** **`PostgreSQL`** **`Prometheus`** **`Grafana`** **`OpenTelemetry`** **`Docker`**
 
 Operator dashboard ("Sentinel") for running AI applications in production: LLM **request tracing, token and cost accounting, latency (P95) and reliability metrics**, model and provider comparison, a **prompt-version registry**, quality and hallucination-risk signals, and **drift and threshold alerts** from consecutive 14-day windows. Exposes Prometheus metrics with a provisioned Grafana dashboard, optional OpenTelemetry/Langfuse-compatible export, tests and CI. Seeded with synthetic traces; the evaluator is a disclosed heuristic, not a production safety control.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔹 [AI Triage Console](https://github.com/brianmahlatini/AI-Triage-Console)
 **`Django REST Framework`** **`React`** **`PostgreSQL`** **`Docker`** — **27 tests**
 
 Multi-tenant support triage where an LLM classifier acts only inside limits it cannot exceed. Five ordered **autonomy rules** in one enforcement point, **idempotent intake** enforced by a database constraint, **rules-before-models** pre-scoring that skipped inference on 7 of 10 tickets, and an **append-only audit trail** with no update or delete path.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔹 [AI SaaS Automation Platform](https://github.com/brianmahlatini/AI-SAAS-AUTOMATION-PLATFORM)
 **`Next.js`** **`Node.js`** **`Redis`** **`BullMQ`** **`Stripe`** **`OpenAI`**
 
 AI-powered workflow automation with a **distributed execution engine** and interfaces for configuring and running automated workflows. Scalable background processing on **BullMQ** queues, real-time run tracking over **WebSockets**, token-based usage metering, and **Stripe subscription plus usage-based billing**.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ***
 
@@ -169,80 +197,112 @@ AI-powered workflow automation with a **distributed execution engine** and inter
 
 Millisecond transaction scoring. Logistic Regression, Random Forest, XGBoost and LightGBM compared on **PR-AUC — 0.871 best**, detecting **~93% of fraudulent transactions on unseen data**, with **SHAP explainability** and Postgres-backed audit logging behind a production inference API.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔸 [Customer Analytics & A/B Testing Platform](https://github.com/brianmahlatini/Customer-Analytics-AB-Testing-Platform)
 **`Python`** **`scikit-learn`** **`FastAPI`** **`React`** **`Docker`**
 
 **RFM segmentation**, clustering, churn prediction, **CLV modelling**, cohort and funnel analysis, market basket analysis and **A/B testing** — with **leakage-free feature engineering** throughout, and predictive models exposed through FastAPI and React dashboards.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔸 [RAG Document Q&A Platform (Tesla ChatBot)](https://github.com/brianmahlatini/RAG-Document-QA-Platform-Tesla-ChatBot)
 **`FastAPI`** **`OpenAI`** **`FAISS`** **`TF-IDF`** **`React`**
 
 Retrieval-augmented question answering over uploaded PDFs. **TF-IDF retrieval with optional FAISS acceleration**, with OpenAI generating context-aware answers from retrieved passages. Includes a **multilingual translation pipeline**, auth, RBAC, rate limiting, structured logging, audit logs, exports and an admin analytics dashboard.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔸 [Recommendation Engine](https://github.com/brianmahlatini/Recommendation-Engine)
 **`Python`** **`Matrix Factorization`** **`Neural CF`** **`FastAPI`**
 
 Collaborative filtering, **SVD**, **neural collaborative filtering** and popularity baselines — evaluated with **Leave-One-Out validation, Hit Rate, Precision@K, NDCG@K** and catalogue coverage. Shared feature pipelines **eliminate train/serve skew**.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔸 [Customer Churn Prediction Platform](https://github.com/brianmahlatini/Customer-Churn-Prediction-Platform)
 **`Python`** **`scikit-learn`** **`XGBoost`** **`FastAPI`**
 
 End-to-end churn modelling with **leakage-aware feature engineering**, class-imbalance handling, threshold optimisation tied to retention cost, and a served inference endpoint.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔸 [Demand Forecasting Platform](https://github.com/brianmahlatini/Demand-Forecasting-Platform)
 **`Python`** **`Prophet`** **`Time Series`** **`FastAPI`**
 
 Time-series forecasting with **trend, seasonality and stationarity analysis**, strict **time-based train/test splitting** to prevent lookahead bias, and MAPE/MAE/RMSE evaluation.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔸 [Customer Analytics & A/B Testing Experimentation Platform](https://github.com/brianmahlatini/Customer-Analytics-A-B-Testing-Experimentation-Platform)
 **`Python`** **`Statistics`** **`Uplift Modelling`** **`FastAPI`** **`React`** **`PostgreSQL`**
 
 Decides whether a campaign or product change *actually* improves outcomes. **Power analysis** for sample size and duration, z-tests and Welch tests with 95% confidence intervals, **sample-ratio-mismatch detection** (chi-square), data-quality checks, guardrail metrics, and a **T-learner uplift model** with segment-level CATE ranking for targeting — ending in a clear launch recommendation on a React dashboard. Built on generated experiment data.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔸 [Retail Sales & Demand Forecasting Platform](https://github.com/brianmahlatini/Retail-Sales-Demand-Forecasting-Platform)
 **`Python`** **`SARIMA`** **`LightGBM`** **`FastAPI`** **`React`**
 
 Product-store demand forecasting that benchmarks a seasonal-naive baseline, **SARIMA**, Random Forest and **LightGBM** on a strict time-based split with lag and rolling features, adds **prediction intervals**, and converts forecasts into **inventory actions** (days of cover, stockout and overstock probability). Built on generated retail data.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔸 [Intelligent Fraud Detection & Risk Scoring System](https://github.com/brianmahlatini/Intelligent-Fraud-Detection-Risk-Scoring-System)
 **`Python`** **`XGBoost`** **`SHAP`** **`FastAPI`** **`React`** **`Docker`**
 
 Scores each transaction on a **0–1000 risk scale** with class-weighted training, Logistic Regression, Random Forest, Gradient Boosting and XGBoost compared, and **cost-aware threshold tuning** that weighs fraud loss against analyst review cost. SHAP explanations and a React monitoring dashboard support analyst investigation. Trained on a generated, heavily imbalanced dataset.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔸 [Customer Profitability, Churn & Retention Prediction](https://github.com/brianmahlatini/Customer-Profitability-Churn-Retention-Prediction)
 **`Python`** **`XGBoost`** **`SHAP`** **`FastAPI`** **`React`**
 
 Predicts 90-day churn, estimates **customer profitability** (revenue minus attributable cost) and segments customers by commercial value, with **probability calibration**, ROC-AUC, PR-AUC and Brier score. Reason codes explain churn drivers and retention work is **ranked by expected financial value**.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔸 [Customer Feedback Intelligence & Sentiment Analysis](https://github.com/brianmahlatini/Customer-Feedback-Intelligence-Sentiment-Analysis)
 **`Python`** **`NLP`** **`XGBoost`** **`TF-IDF`** **`Hugging Face`** **`FastAPI`** **`React`**
 
 NLP pipeline for reviews, tickets and surveys: TF-IDF + Logistic Regression baseline against Random Forest and **XGBoost sentiment classifiers**, a **complaint-category classifier**, an optional Hugging Face transformer comparison, and a Plotly dashboard that surfaces recurring complaints and the feedback that needs human review.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔸 [Sales Recommendation & Next-Best-Product Engine](https://github.com/brianmahlatini/Sales-Recommendation-Next-Best-Product-Engine)
 **`Python`** **`Gradient Boosting`** **`FastAPI`** **`React`**
 
 Recommends the next product to offer each customer by predicting **45-day purchase probability**, blended with similarity and business-value ranking signals. Evaluated with **Precision@K, Recall@K, NDCG@K**, ROC-AUC and average precision, and shown with expected business impact on a React dashboard.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔸 [YOLO-Based Retail Product Detection & Sales Forecasting](https://github.com/brianmahlatini/YOLO-Based-Retail-Product-Detection-Sales-Forecasting)
 **`Python`** **`YOLO`** **`Computer Vision`** **`scikit-learn`** **`FastAPI`** **`React`**
 
 **Computer vision meets demand planning:** a YOLO-format shelf-image dataset and product-detection service turn visible shelf counts into planning signals, feeding a separate supervised model (Random Forest vs Gradient Boosting, evaluated on MAE, RMSE and WAPE) that predicts next-period sales and potential stock shortages.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔸 [YOLO-Based Medical Image Abnormality Detection](https://github.com/brianmahlatini/YOLO-Based-Medical-Image-Abnormality-Detection)
 **`Python`** **`YOLO`** **`Ultralytics`** **`XGBoost`** **`FastAPI`** **`React`**
 
 Detects and **localises suspected abnormalities** in chest X-ray-like images: YOLO-format bounding-box annotations, an optional **Ultralytics YOLO training path**, a supervised classifier (Random Forest vs XGBoost), precision, recall, **mAP@50 and mAP@50-95** evaluation, and a React upload interface returning probabilities with boxes and confidence. Experimental research system on generated images — not a diagnostic tool.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔸 [Drug Recommendation & Treatment Decision Support System](https://github.com/brianmahlatini/Drug-Recommendation-Treatment-Decision-Support-System)
 **`Python`** **`FastAPI`** **`React`** **`XGBoost`** **`TF-IDF`** **`PostgreSQL`** **`Docker`**
 
 Clinical decision-support prototype that ranks candidate treatments for a patient profile using **TF-IDF and cosine-similarity matching**, rule alignment and outcome models (Random Forest, XGBoost), with **contraindication, allergy and drug-interaction checks** and a transparent explanation trail for every recommendation. Prototype on synthetic data, not a prescribing tool.
 
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
+
 ### 🔸 [AI Knowledge Base Platform](https://github.com/brianmahlatini/AI-Knowledge-Base-Platform)
 **`Next.js`** **`PostgreSQL`** **`pgvector`** **`Prisma`** **`OpenAI`**
 
 A Notion-plus-ChatGPT style workspace: rich-text documents, **embeddings with pgvector for semantic search**, document-aware **AI Q&A over a user's own content**, AI summaries, share links and version history on every save.
+
+**📌 Portfolio version: built on non-confidential data that mirrors a real business scenario — the repo README states exactly what data it uses.**
 
 ### 🔸 [vecsearch — Vector Similarity Search Library](https://github.com/brianmahlatini/vecsearch)
 **`C++20`** **`AVX2/FMA`** **`IVF`** **`k-means`**
