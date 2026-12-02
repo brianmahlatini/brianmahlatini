@@ -20,6 +20,8 @@
 
 I build **production systems that actually run** — generative AI systems, ML models and AI agents — not demos, not notebooks. Systems that handle real traffic, fail safely, and leave an audit trail.
 
+> **A note on the projects:** these repositories reproduce the kind of systems I build for companies. Client data is confidential and can't be shared publicly, so each project is built on synthetic or generated data that mimics real business scenarios — and every repo's README states exactly what data it uses.
+
 My work spans three connected areas:
 
 **🧠 Machine Learning & Data Science** — Classification, forecasting, recommendation, churn and risk scoring with **scikit-learn, XGBoost, LightGBM and PyTorch** — with leakage-free feature engineering, statistical analysis and A/B testing, threshold optimisation tied to business cost, **SHAP** explainability, and **MLflow**-tracked deployment rather than models that die in a notebook.
