@@ -20,7 +20,7 @@
 
 I build **production systems that actually run** — generative AI systems, ML models and AI agents — not demos, not notebooks. Systems that handle real traffic, fail safely, and leave an audit trail.
 
-> **A note on the projects:** these repositories reproduce the kind of systems I build for companies. Client data is confidential and can't be shared publicly, so each project is built on synthetic or generated data that mimics real business scenarios — and every repo's README states exactly what data it uses.
+> **A note on the projects:** these repositories are portfolio versions of the kind of systems I build for companies. Client data is confidential and can't be shared publicly, so each project is rebuilt on non-confidential data that mirrors real business scenarios — and every repo's README states exactly what data it uses.
 
 My work spans three connected areas:
 
