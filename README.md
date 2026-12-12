@@ -36,7 +36,7 @@ The thread running through all of it is **reliability and safety engineering**: 
 
 ## 💼 Experience
 
-### **Software Engineer | AI & Data**
+### **Software Engineer & AI**
 **Genius Humans** · Full-time · Hybrid · Cape Town, South Africa · *Jun 2024 – Present*
 
 - Designed and shipped **production agentic AI systems** — multi-lane classification pipelines, LLM answering layers grounded in **RAG**, structured output contracts, tool calling, and confidence-gated routing with explicit autonomy boundaries
