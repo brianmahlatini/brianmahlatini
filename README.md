@@ -39,45 +39,145 @@ The thread running through all of it is **reliability and safety engineering**: 
 ### **Software Engineer & AI**
 **Genius Humans** · Full-time · Hybrid · Cape Town, South Africa · *Jun 2024 – Present*
 
-- Designed and shipped **production agentic AI systems** — multi-lane classification pipelines, LLM answering layers grounded in **RAG**, structured output contracts, tool calling, and confidence-gated routing with explicit autonomy boundaries
-- Built **large-scale workflow automation** in **n8n** (40–113 node pipelines): multi-source intake, parallel enrichment, deterministic pre-scoring that gates LLM spend, idempotent writes, quarantine paths, and per-run metrics
-- **Trained, evaluated and deployed machine learning models** for classification, forecasting, recommendation and risk scoring using **scikit-learn, XGBoost and LightGBM** — with cross-validation, hyperparameter tuning, class-imbalance handling, and **data-leakage detection** built into every pipeline
-- Built **end-to-end ML pipelines** covering ingestion, preprocessing, **feature engineering**, training, validation, inference and serving — with shared feature code across train and serve to **eliminate train/serve skew**
-- Evaluated models on the metrics that match the decision, not just accuracy — **ROC-AUC, PR-AUC, precision/recall/F1, NDCG@K, MAPE/RMSE** — with **threshold optimisation tied to business cost** and **SHAP/LIME explainability** for stakeholder-facing decisions
-- Worked with **deep learning and model fine-tuning** — **PyTorch** training loops, CNNs and transfer learning, **YOLO fine-tuning** for object detection, and **LoRA/QLoRA fine-tuning** of open models (Llama 3, BERT) via **Hugging Face** where a hosted API wasn't the right fit
-- Applied **MLOps practice** — **MLflow** experiment tracking, model versioning and registry, drift detection, retraining pipelines, and containerised model deployment behind **FastAPI** inference endpoints
+Developing enterprise AI applications, Generative AI solutions and intelligent business automation systems. Focused on integrating large language models, AI agents and enterprise systems to solve operational problems through reliable, production-oriented applications.
 
-> `Python` · `SQL` · `FastAPI` · `n8n` · `Claude/OpenAI APIs` · `scikit-learn` · `XGBoost` · `PyTorch` · `MLflow` · `PostgreSQL/Supabase` · `AWS` · `Docker`
+**Generative AI & LLM Engineering**
 
-<br>
+- Design and develop **Generative AI applications** using **OpenAI and Anthropic Claude APIs** for intelligent information processing, business assistance and automated workflows
+- Engineer prompts, structured outputs, **function calling and tool-calling** mechanisms to enable LLMs to interact with external systems and execute defined operations
+- Architect **Retrieval-Augmented Generation (RAG)** solutions connecting language models to internal knowledge sources, policy documentation and live system-of-record APIs
+- Develop retrieval pipelines involving document ingestion, text extraction, chunking, embeddings, vector search and contextual response generation
+- Build multi-step AI workflows combining LLM reasoning, external tools, databases and enterprise applications
+- Implement **confidence-based routing**, output validation and controlled autonomy to manage uncertain AI responses
+- Integrate **AI agents** with business systems through approved tools and API interfaces
+- Apply **human-in-the-loop** review mechanisms where AI-generated decisions require verification or approval
+
+**Machine Learning & Data Science**
+
+- Develop machine learning solutions using Python to address classification, prediction and business decision-support problems
+- Perform data preparation, cleaning, exploratory analysis, feature engineering, model training and validation
+- Build predictive models using **scikit-learn, XGBoost and LightGBM**
+- Apply classification techniques to fraud detection and other predictive analytics use cases
+- Evaluate models using precision, recall, F1-score, ROC-AUC and PR-AUC, selecting metrics appropriate to each business problem
+- Use **SHAP** and feature-importance analysis to interpret model behaviour and understand the variables influencing predictions
+- Explore customer analytics, behavioural patterns and recommendation-engine approaches
+- Integrate machine learning capabilities into backend applications through API-based prediction services
+
+**AI Automation & n8n Workflow Engineering**
+
+- Architect and maintain complex **n8n automation pipelines**, including workflows containing approximately 40–113 nodes
+- Build multi-source intake, parallel enrichment and conditional processing workflows connecting business applications, APIs, databases and AI services
+- Implement idempotent operations, validation, retry mechanisms and exception-handling strategies
+- Design quarantine and controlled replay paths to isolate failed records and support recovery
+- Integrate LLMs into automated workflows for information extraction, classification, summarisation and decision support
+- Develop enterprise integrations involving Microsoft Graph, helpdesk platforms, payment gateways, identity verification and banking-related services
+- Implement webhook integrations and HMAC-based request verification where required
+- Establish per-run metrics, logging and execution traceability for monitoring and troubleshooting
+- Diagnose complex automation failures and improve workflow reliability through structured investigation and recovery mechanisms
+
+**Backend & AI Application Engineering**
+
+- Develop **Python and FastAPI** services that expose AI capabilities through REST APIs
+- Integrate AI applications with PostgreSQL, MongoDB, external APIs and enterprise platforms
+- Implement request validation, structured data exchange and exception management
+- Use Docker and cloud-based infrastructure to package and support application components
+- Apply software engineering practices to improve the reliability, maintainability and scalability of AI applications
+
+> **Core Technologies:** Python · FastAPI · OpenAI API · Anthropic Claude API · LLMs · Generative AI · RAG · AI Agents · Tool Calling · Structured Outputs · scikit-learn · XGBoost · LightGBM · SHAP · Pandas · n8n · PostgreSQL · MongoDB · REST APIs · Webhooks · Docker · AWS · Git
+
+---
 
 ### **AI Solutions Builder**
-**KGA Life** · Contract · Stellenbosch, Western Cape, South Africa · Remote-based project · *Jul 2025 – Sep 2026*
+**KGA Life** · Contract · Remote-based project · Stellenbosch, Western Cape, South Africa · *Jul 2025 – Sep 2026*
 
-- Designed and shipped **production AI systems for insurance operations** — agentic request classification, LLM answering layers grounded in **RAG** over policy documentation and live system-of-record APIs, and confidence-gated routing with explicit autonomy boundaries
-- Built **large-scale automation in n8n** (40–113 node pipelines): multi-source intake, parallel enrichment, deterministic pre-scoring that gates LLM spend, idempotent writes, quarantine paths and per-run metrics
-- Developed **machine learning models for insurance prediction** — risk scoring, lapse and churn prediction, and classification using **scikit-learn, XGBoost and LightGBM**, with leakage-free feature engineering, threshold optimisation tied to business cost and **SHAP** explainability
-- Automated **claims processing end to end** across multiple claim types, integrating policy administration, identity verification, bank-account validation and batch payment systems
-- Contributed to a **claims portal** built with FastAPI, React, Supabase, AWS S3 and AI-powered document processing, and supported insurance and payment-related integrations including Pay@ and BillPay workflows
+Delivered applied AI solutions for insurance operations through a remote-based contract engagement. Focused on intelligent claims document processing, automated information extraction, AI-assisted verification and integration of intelligent systems into insurance business workflows. *This was a separate contract engagement undertaken concurrently with my full-time position at Genius Humans.*
 
-> `Python` · `FastAPI` · `n8n` · `Claude/OpenAI APIs` · `scikit-learn` · `XGBoost` · `PostgreSQL/Supabase` · `AWS` · `Docker`
+**Applied AI & Insurance Document Intelligence**
 
-<br>
+- Developed an **AI-powered insurance claims document processing** solution using Python and FastAPI
+- Designed document ingestion and extraction pipelines to transform information from insurance documents into structured data
+- Implemented automated extraction of relevant information to support claims-related processing and verification
+- Developed validation mechanisms to check extracted information against expected business requirements
+- Established **confidence thresholds** to identify incomplete, inconsistent or uncertain extraction results
+- Implemented **human-in-the-loop review**, routing low-confidence results to human reviewers instead of allowing uncertain AI outputs to proceed automatically
+- Connected AI document processing services with insurance application functionality and operational workflows
+- Applied structured processing and exception handling to manage incomplete documents and extraction errors
 
-### **Software Engineer**
-**Wenzhou Hams Information Technology Company Limited** · Full-time · Hybrid · Wenzhou, Zhejiang, China · *Oct 2021 – Jun 2024*
+**RAG & AI-Powered Information Retrieval**
 
-- Designed and built **AI agents and LLM-powered features** that automated business tasks, connected to backend services, databases and third-party systems
-- Designed, trained and evaluated **machine learning models** for business use cases — data preparation, feature engineering and model evaluation through to serving predictions behind REST APIs
-- Applied **data science** methods — exploratory and statistical analysis and model evaluation — to turn business data into decisions
-- Built **backend services and REST APIs** using **Python** and **Node.js/Express** against PostgreSQL and MongoDB, serving internal business operations and client-facing applications
-- Designed **ETL workflows and integration services** covering ingestion, transformation, validation, persistence and reporting across multiple data sources
-- Designed **relational schemas and indexing strategies**, normalised existing models, and optimised slow query paths across reporting workloads
-- Built **data validation and cleaning layers** that caught malformed records at the boundary rather than downstream in reporting
-- Wrote **unit and integration tests**, structured logging, and error handling to make production issues diagnosable rather than mysterious
-- Supported **deployments and live production systems**, debugging incidents and shipping fixes against running services
+- Implemented retrieval-related functionality using **Pinecone and Supabase** to support access to relevant information
+- Worked with document-based knowledge retrieval approaches to make business information accessible to AI-powered applications
+- Integrated OpenAI-powered functionality into document and information-processing workflows
+- Connected AI processing capabilities with backend services and application data
 
-> `Python` · `scikit-learn` · `LLM APIs` · `SQL` · `Node.js` · `PostgreSQL` · `MongoDB` · `Docker`
+**Insurance System Integrations**
+
+- Developed Python and FastAPI backend services connecting AI functionality with insurance systems
+- Worked on integrations involving policy administration, identity verification and bank-account validation
+- Integrated Netcash payment functionality into relevant business workflows
+- Worked on a Department of Home Affairs (DHA) death-status verification API integration supporting insurance-related checks
+- Connected application services with external providers and databases to support controlled information exchange
+- Implemented validation and error-handling mechanisms around external service integrations
+
+**Intelligent Workflow Automation**
+
+- Developed the **Bingo n8n workflow** connecting Microsoft Outlook, FastAPI and Freshdesk
+- Automated information transfer between email, backend processing and customer support systems
+- Integrated API-driven operations into multi-step workflows supporting insurance business processes
+- Contributed to an insurance claims application using React and Supabase
+- Used AWS S3 for document and file storage integration
+- Investigated and resolved n8n performance problems, including an out-of-memory issue
+- Performed application debugging, integration testing and workflow troubleshooting
+
+**Achievement:** 🏆 Won **first place in KGA Life's internal AI competition**, achieving a score of **92/100**
+
+> **Core Technologies:** Python · FastAPI · OpenAI API · Applied AI · Document Intelligence · RAG · Pinecone · Supabase · n8n · Microsoft Outlook · Freshdesk · React · AWS S3 · REST APIs · Netcash · Docker
+
+---
+
+### **Software Engineer – AI & Backend Development**
+**Wenzhou Hams Information Technology Company Limited** · Remote · Wenzhou, Zhejiang, China · *Oct 2021 – Jun 2024*
+
+Worked remotely on software development and AI-related application projects alongside a four-year Bachelor of Engineering degree in Computer Science at Wenzhou University. Contributed to the development of intelligent application functionality, machine learning-related solutions, data-processing components and backend services.
+
+**Artificial Intelligence & Machine Learning Development**
+
+- Contributed to AI-oriented application development using Python and machine learning techniques
+- Worked with structured datasets and data-processing workflows to prepare information for analytical and machine learning applications
+- Applied data cleaning, preprocessing and feature preparation techniques to support model development
+- Worked with machine learning approaches for predictive analysis, classification and data-driven application functionality
+- Applied Python-based AI and machine learning libraries to develop and integrate intelligent application components
+- Supported the integration of model-related functionality into backend applications and API services
+- Worked with application data and model outputs to support automated processing and intelligent functionality
+
+**AI Application Backend Development**
+
+- Developed backend services using Python, FastAPI and Django to support AI-enabled application functionality
+- Built REST APIs to expose application services, process requests and connect AI components with other system modules
+- Implemented server-side application logic, data validation and structured request and response handling
+- Used Node.js and Express to develop backend services and integrate application components
+- Connected AI-related processing functionality with databases and other application services
+- Developed reusable backend components to support maintainable application architecture
+
+**Data Engineering & Database Development**
+
+- Designed and maintained database structures supporting application data and AI-related processing requirements
+- Developed SQL queries for data retrieval, transformation and application operations
+- Worked with PostgreSQL and MongoDB for relational and document-oriented data storage
+- Optimised SQL queries, database access patterns and indexing to improve data retrieval performance
+- Contributed to approximately 20–30% improvement in database query efficiency through SQL and database optimisation
+- Implemented data validation and consistency checks to improve the reliability of application data
+
+**API Integration & Software Engineering**
+
+- Integrated backend applications with external APIs and third-party services
+- Developed data-processing functionality to transform and validate information exchanged between application components
+- Implemented structured data exchange between services to support reliable application workflows
+- Used Docker and Git to support application development and source-code management
+- Participated in software implementation, debugging, testing and maintenance
+- Managed remote development responsibilities while completing undergraduate Computer Science studies
+
+> **Core Technologies:** Python · Machine Learning · AI Application Development · FastAPI · Django · Node.js · Express · C# · ASP.NET Core · PostgreSQL · MongoDB · SQL · REST APIs · Pandas · Docker · AWS · Git
 
 ***
 
@@ -332,8 +432,8 @@ Java · Spring Boot · C# · ASP.NET Core · Go · PHP · C++ · C · RabbitMQ �
 
 ## 🎓 Education
 
-**B.Eng. Computer Science and Technology**
-*Wenzhou University, Zhejiang, China*
+**Bachelor of Engineering (B.Eng.) in Computer Science**
+*Wenzhou University, Zhejiang, China · Graduated June 2024 · Four-year undergraduate degree*
 
 ***
 
