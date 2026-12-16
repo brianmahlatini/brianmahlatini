@@ -177,7 +177,7 @@ Worked remotely on software development and AI-related application projects alon
 - Participated in software implementation, debugging, testing and maintenance
 - Managed remote development responsibilities while completing undergraduate Computer Science studies
 
-> **Core Technologies:** Python · Machine Learning · AI Application Development · FastAPI · Django · Node.js · Express · C# · ASP.NET Core · PostgreSQL · MongoDB · SQL · REST APIs · Pandas · Docker · AWS · Git
+> **Core Technologies:** Python · Machine Learning · AI Application Development · FastAPI · Django · Node.js · Express · PostgreSQL · MongoDB · SQL · REST APIs · Pandas · Docker · AWS · Git
 
 ***
 
@@ -424,6 +424,7 @@ Exact (flat) and approximate (**IVF**) k-nearest-neighbour search over float32 e
 | **Automation & Integration** | **n8n** · AI Workflow Automation · Microsoft Graph · Freshdesk · Payment gateways · Pay@ & BillPay integrations · Webhooks · Third-party REST/SOAP integration · API Management |
 | **Databases** | PostgreSQL · Supabase · MongoDB · Redis · Pinecone *(vector)* · pgvector · SQLite |
 | **Cloud Platforms: AWS & Microsoft Azure** | **AWS:** EC2 · S3 · Lambda · RDS · IAM · CloudWatch · API Gateway · KMS · CloudFront · Elastic Beanstalk <br> **Microsoft Azure (equivalents):** Azure Virtual Machines · Azure Blob Storage · Azure Functions · Azure SQL Database · Azure Database for PostgreSQL · Microsoft Entra ID · Azure Role-Based Access Control (Azure RBAC) · Azure Monitor · Log Analytics · Azure API Management <br> **Cloud Concepts:** Virtual Servers · Object Storage · Serverless Computing · Managed Relational Databases · Identity & Access Management · Logging & Monitoring · API Management |
+| **Additional Work Experience (Freelance)** | Java · Spring Boot · C# · ASP.NET Core · Go · PHP · DevOps |
 
 **Secondary stack** — not my day-to-day focus, but I've built with these and am comfortable picking them up on a project:
 Java · Spring Boot · C# · ASP.NET Core · Go · PHP · C++ · C · RabbitMQ · SignalR · Elasticsearch · Azure
